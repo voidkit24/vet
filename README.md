@@ -1,6 +1,6 @@
 # vet: File Triage & Artifact Extraction
 
-[![CI](https://github.com/MrWaifu24/vet/actions/workflows/ci.yml/badge.svg)](https://github.com/MrWaifu24/vet/actions/workflows/ci.yml)
+[![CI](https://github.com/voidkit24/vet/actions/workflows/ci.yml/badge.svg)](https://github.com/voidkit24/vet/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)](pyproject.toml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 <a href="https://www.namtao.com/0rwx/"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/ai-w-dark.svg"><img src=".github/ai-w-light.svg" alt="AI use: Level W (Write), with help from an AI co-writer" height="20"></picture></a>
@@ -126,15 +126,15 @@ $ vet invoice_2026.pdf --extract extracted
 With [pipx](https://pipx.pypa.io/) or [uv](https://docs.astral.sh/uv/):
 
 ```sh
-pipx install git+https://github.com/MrWaifu24/vet
+pipx install git+https://github.com/voidkit24/vet
 # or
-uv tool install git+https://github.com/MrWaifu24/vet
+uv tool install git+https://github.com/voidkit24/vet
 ```
 
 From source:
 
 ```sh
-git clone https://github.com/MrWaifu24/vet && cd vet
+git clone https://github.com/voidkit24/vet && cd vet
 uv sync
 uv run vet --help
 ```
